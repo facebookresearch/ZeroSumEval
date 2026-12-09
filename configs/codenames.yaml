@@ -1,0 +1,34 @@
+manager:
+  output_dir: ../output/codenames_game
+  max_player_attempts: 5
+  max_rounds: 60
+game:
+  name: codenames
+  args:
+    board_size: 16
+    num_targets: 8
+    max_turns: 6
+    allow_bonus_guess: true
+    players:
+      spymaster:
+        class: codenames_spymaster
+        args:
+          id: llama3.3 70b spymaster
+          actions:
+            - name: GiveClue
+              optimize: false
+              metric: codenames_clue_validation_metric
+          lm:
+            model: openrouter/meta-llama/llama-3.3-70b-instruct
+          max_tries: 5
+      guesser:
+        class: codenames_guesser
+        args:
+          id: llama3.3 70b guesser
+          actions:
+            - name: MakeGuess
+              optimize: false
+              metric: codenames_guess_validation_metric
+          lm:
+            model: openrouter/meta-llama/llama-3.3-70b-instruct
+          max_tries: 5

@@ -127,12 +127,13 @@ zseval --calculate_ratings --output_dir match_pool_log/
 ZeroSumEval currently supports the following games:
 
 1. Chess
-2. Debate
-3. Gandalf (Password Guessing)
-4. Liar's Dice
-5. Math Quiz
-6. Poker (Simple Texas Hold'em)
-7. PyJail (Capture The Flag)
+2. Codenames (Cooperative)
+3. Debate
+4. Gandalf (Password Guessing)
+5. Liar's Dice
+6. Math Quiz
+7. Poker (Simple Texas Hold'em)
+8. PyJail (Capture The Flag)
 
 Each game is implemented as a separate module in the `zero_sum_eval/games/` directory.
 
