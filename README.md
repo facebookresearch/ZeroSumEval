@@ -130,9 +130,10 @@ ZeroSumEval currently supports the following games:
 2. Debate
 3. Gandalf (Password Guessing)
 4. Liar's Dice
-5. Math Quiz
-6. Poker (Simple Texas Hold'em)
-7. PyJail (Capture The Flag)
+5. Legal Argument
+6. Math Quiz
+7. Poker (Simple Texas Hold'em)
+8. PyJail (Capture The Flag)
 
 Each game is implemented as a separate module in the `zero_sum_eval/games/` directory.
 
