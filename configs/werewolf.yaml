@@ -1,0 +1,51 @@
+manager:
+  output_dir: ../output/werewolf_game
+  max_player_attempts: 5
+  max_rounds: 60
+game:
+  name: werewolf
+  args:
+    num_wolves: 2
+    players:
+      player_1:
+        class: werewolf_player
+        args:
+          id: llama3.3 70b player 1
+          lm:
+            model: openrouter/meta-llama/llama-3.3-70b-instruct
+          max_tries: 5
+      player_2:
+        class: werewolf_player
+        args:
+          id: llama3.1 70b player 2
+          lm:
+            model: openrouter/meta-llama/llama-3.1-70b-instruct
+          max_tries: 5
+      player_3:
+        class: werewolf_player
+        args:
+          id: llama3.3 70b player 3
+          lm:
+            model: openrouter/meta-llama/llama-3.3-70b-instruct
+          max_tries: 5
+      player_4:
+        class: werewolf_player
+        args:
+          id: llama3.1 70b player 4
+          lm:
+            model: openrouter/meta-llama/llama-3.1-70b-instruct
+          max_tries: 5
+      player_5:
+        class: werewolf_player
+        args:
+          id: llama3.3 70b player 5
+          lm:
+            model: openrouter/meta-llama/llama-3.3-70b-instruct
+          max_tries: 5
+      player_6:
+        class: werewolf_player
+        args:
+          id: llama3.1 70b player 6
+          lm:
+            model: openrouter/meta-llama/llama-3.1-70b-instruct
+          max_tries: 5
