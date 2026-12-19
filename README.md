@@ -133,6 +133,7 @@ ZeroSumEval currently supports the following games:
 5. Math Quiz
 6. Poker (Simple Texas Hold'em)
 7. PyJail (Capture The Flag)
+8. Werewolf/Mafia
 
 Each game is implemented as a separate module in the `zero_sum_eval/games/` directory.
 
